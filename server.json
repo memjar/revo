@@ -8,13 +8,13 @@
     "url": "https://github.com/memjar/revo",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "6.3.0",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@memjar/revo",
-      "version": "0.1.0",
+      "version": "6.3.0",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"

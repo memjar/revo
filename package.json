@@ -1,7 +1,7 @@
 {
   "name": "@memjar/revo",
   "mcpName": "io.github.memjar/revo",
-  "version": "0.1.0",
+  "version": "6.3.0",
   "description": "Sovereign reverse engineering toolkit — CLI, MCP server, and HTTP API.",
   "license": "MIT",
   "repository": {
